@@ -16,3 +16,6 @@ echo "$FILES" | xargs git add
 exit 0
 ```
 
+![image](https://github.com/ITU-BDSA23-GROUP21/Chirp/assets/56914972/be79696e-96b7-4f0b-9e91-d92b1150c9e8)
+If you get the warning above on commit, navigate to the `pre-commit` file in a terminal, and run the command `chmod +x pre-commit`
+
