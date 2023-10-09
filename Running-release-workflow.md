@@ -7,3 +7,6 @@ i.e.
 
 * git tag -a v2.0.0 -m 'First release of Chirp 2...'
 * git push origin --tags
+
+To see the existing tags (in order to get new release number), run 
+* git tag -l
